@@ -1,0 +1,16 @@
+product_id,product_name,category,price,stock_quantity,supplier,created_date
+P001,Wireless Headphones,Electronics,79.99,150,TechCorp,2021-06-01
+P002,Running Shoes,Sports,59.99,200,SportWorld,2021-07-15
+P003,Coffee Maker,Kitchen,49.99,80,HomeGoods,2021-08-20
+P004,Python Programming Book,Books,39.99,300,EduPress,2021-09-10
+P005,Yoga Mat,Sports,29.99,120,SportWorld,2021-10-05
+P006,Bluetooth Speaker,Electronics,49.99,90,TechCorp,2021-11-12
+P007,Desk Lamp,Home,24.99,175,HomeGoods,2021-12-01
+P008,Water Bottle,Sports,19.99,400,SportWorld,2022-01-18
+P009,Mechanical Keyboard,Electronics,129.99,60,TechCorp,2022-02-22
+P010,Notebook Set,Stationery,14.99,500,EduPress,2022-03-30
+P011,Smart Watch,Electronics,199.99,45,TechCorp,2022-04-10
+P012,Cooking Pan Set,Kitchen,89.99,70,HomeGoods,2022-05-05
+P013,Resistance Bands,Sports,24.99,NULL,SportWorld,2022-06-14
+P014,USB-C Hub,Electronics,-5.00,110,TechCorp,2022-07-20
+P015,Journal,Stationery,12.99,600,EduPress,2022-08-08

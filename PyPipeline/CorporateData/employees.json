@@ -1,0 +1,15 @@
+[
+  {"employee_id": "E001", "name": "Sophia Turner", "department": "Engineering", "salary": 95000, "hire_date": "2019-03-12", "manager_id": "E010", "performance_score": 4.5, "email": "sophia.turner@company.com", "is_active": true},
+  {"employee_id": "E002", "name": "James Carter", "department": "Marketing", "salary": 72000, "hire_date": "2020-07-01", "manager_id": "E011", "performance_score": 3.8, "email": "james.carter@company.com", "is_active": true},
+  {"employee_id": "E003", "name": "Aisha Patel", "department": "Engineering", "salary": 105000, "hire_date": "2018-11-20", "manager_id": "E010", "performance_score": 4.9, "email": "aisha.patel@company.com", "is_active": true},
+  {"employee_id": "E004", "name": "Carlos Mendez", "department": "Sales", "salary": 68000, "hire_date": "2021-01-15", "manager_id": "E012", "performance_score": null, "email": "carlos.m@company.com", "is_active": true},
+  {"employee_id": "E005", "name": "Emily Zhang", "department": "HR", "salary": 61000, "hire_date": "2020-05-22", "manager_id": "E013", "performance_score": 4.1, "email": "emily.zhang@company.com", "is_active": true},
+  {"employee_id": "E006", "name": "Marcus Johnson", "department": "Engineering", "salary": -500, "hire_date": "2022-02-28", "manager_id": "E010", "performance_score": 3.5, "email": "marcus.j@company.com", "is_active": true},
+  {"employee_id": "E007", "name": "Priya Singh", "department": "Finance", "salary": 88000, "hire_date": "2017-09-10", "manager_id": "E014", "performance_score": 4.7, "email": "priya.singh@company.com", "is_active": true},
+  {"employee_id": "E008", "name": "Ethan Brooks", "department": "Marketing", "salary": 75000, "hire_date": "2021-06-14", "manager_id": "E011", "performance_score": 3.2, "email": "NOT_AN_EMAIL", "is_active": true},
+  {"employee_id": "E009", "name": "Fatima Al-Hassan", "department": "Sales", "salary": 70000, "hire_date": "2019-12-05", "manager_id": "E012", "performance_score": 4.3, "email": "fatima.ah@company.com", "is_active": false},
+  {"employee_id": "E010", "name": "Daniel Park", "department": "Engineering", "salary": 130000, "hire_date": "2015-04-17", "manager_id": null, "performance_score": 4.8, "email": "daniel.park@company.com", "is_active": true},
+  {"employee_id": "E011", "name": "Laura Bennett", "department": "Marketing", "salary": 95000, "hire_date": "2016-08-30", "manager_id": null, "performance_score": 4.6, "email": "laura.bennett@company.com", "is_active": true},
+  {"employee_id": "E012", "name": "Omar Abdullah", "department": "Sales", "salary": 92000, "hire_date": "2017-03-21", "manager_id": null, "performance_score": 4.4, "email": "omar.a@company.com", "is_active": true},
+  {"employee_id": null, "name": "Ghost Record", "department": "Unknown", "salary": 50000, "hire_date": "2023-01-01", "manager_id": null, "performance_score": 1.0, "email": "ghost@company.com", "is_active": true}
+]

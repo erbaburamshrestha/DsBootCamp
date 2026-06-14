@@ -1,0 +1,11 @@
+[
+  {"project_id": "PRJ001", "project_name": "Cloud Migration", "department": "Engineering", "budget": 500000, "start_date": "2023-01-01", "end_date": "2023-12-31", "status": "active", "priority": "high"},
+  {"project_id": "PRJ002", "project_name": "Brand Relaunch", "department": "Marketing", "budget": 120000, "start_date": "2023-03-01", "end_date": "2023-09-30", "status": "completed", "priority": "medium"},
+  {"project_id": "PRJ003", "project_name": "Sales Automation", "department": "Sales", "budget": 80000, "start_date": "2023-02-15", "end_date": "2023-08-15", "status": "completed", "priority": "high"},
+  {"project_id": "PRJ004", "project_name": "HR Portal", "department": "HR", "budget": 45000, "start_date": "2023-05-01", "end_date": "2023-11-30", "status": "active", "priority": "low"},
+  {"project_id": "PRJ005", "project_name": "Financial Dashboard", "department": "Finance", "budget": -1000, "start_date": "2023-04-01", "end_date": "2023-10-31", "status": "active", "priority": "medium"},
+  {"project_id": "PRJ006", "project_name": "AI Chatbot", "department": "Engineering", "budget": 300000, "start_date": "2023-06-01", "end_date": "2024-06-01", "status": "active", "priority": "high"},
+  {"project_id": "PRJ007", "project_name": "Customer Loyalty", "department": "Marketing", "budget": 95000, "start_date": "2023-07-01", "end_date": "2023-12-31", "status": "active", "priority": "medium"},
+  {"project_id": "PRJ008", "project_name": "Data Warehouse", "department": "Engineering", "budget": 750000, "start_date": "2022-11-01", "end_date": "2023-10-31", "status": "completed", "priority": "high"},
+  {"project_id": null, "project_name": "Orphan Project", "department": "Unknown", "budget": 10000, "start_date": "2023-01-01", "end_date": "2022-01-01", "status": "unknown", "priority": "low"}
+]

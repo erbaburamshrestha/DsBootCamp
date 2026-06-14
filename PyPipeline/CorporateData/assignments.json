@@ -1,0 +1,16 @@
+[
+  {"assignment_id": "A001", "employee_id": "E001", "project_id": "PRJ001", "role": "Lead Developer", "hours_allocated": 800, "start_date": "2023-01-01", "end_date": "2023-12-31"},
+  {"assignment_id": "A002", "employee_id": "E003", "project_id": "PRJ001", "role": "Senior Developer", "hours_allocated": 600, "start_date": "2023-01-01", "end_date": "2023-12-31"},
+  {"assignment_id": "A003", "employee_id": "E002", "project_id": "PRJ002", "role": "Campaign Manager", "hours_allocated": 400, "start_date": "2023-03-01", "end_date": "2023-09-30"},
+  {"assignment_id": "A004", "employee_id": "E004", "project_id": "PRJ003", "role": "Sales Analyst", "hours_allocated": 300, "start_date": "2023-02-15", "end_date": "2023-08-15"},
+  {"assignment_id": "A005", "employee_id": "E005", "project_id": "PRJ004", "role": "HR Lead", "hours_allocated": 250, "start_date": "2023-05-01", "end_date": "2023-11-30"},
+  {"assignment_id": "A006", "employee_id": "E007", "project_id": "PRJ005", "role": "Finance Analyst", "hours_allocated": 350, "start_date": "2023-04-01", "end_date": "2023-10-31"},
+  {"assignment_id": "A007", "employee_id": "E010", "project_id": "PRJ006", "role": "Project Sponsor", "hours_allocated": 200, "start_date": "2023-06-01", "end_date": "2024-06-01"},
+  {"assignment_id": "A008", "employee_id": "E001", "project_id": "PRJ006", "role": "AI Engineer", "hours_allocated": 900, "start_date": "2023-06-01", "end_date": "2024-06-01"},
+  {"assignment_id": "A009", "employee_id": "E011", "project_id": "PRJ007", "role": "Marketing Director", "hours_allocated": 180, "start_date": "2023-07-01", "end_date": "2023-12-31"},
+  {"assignment_id": "A010", "employee_id": "E003", "project_id": "PRJ008", "role": "Data Architect", "hours_allocated": 700, "start_date": "2022-11-01", "end_date": "2023-10-31"},
+  {"assignment_id": "A011", "employee_id": "E999", "project_id": "PRJ001", "role": "Ghost Developer", "hours_allocated": 100, "start_date": "2023-01-01", "end_date": "2023-12-31"},
+  {"assignment_id": "A012", "employee_id": "E002", "project_id": "PRJ999", "role": "Orphan Role", "hours_allocated": 50, "start_date": "2023-01-01", "end_date": "2023-06-01"},
+  {"assignment_id": "A013", "employee_id": "E006", "project_id": "PRJ001", "role": "Junior Dev", "hours_allocated": -100, "start_date": "2023-03-01", "end_date": "2023-12-31"},
+  {"assignment_id": null, "employee_id": "E005", "project_id": "PRJ004", "role": "Null Record", "hours_allocated": 50, "start_date": "2023-05-01", "end_date": "2023-11-30"}
+]

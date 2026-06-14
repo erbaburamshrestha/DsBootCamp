@@ -1,0 +1,16 @@
+customer_id,first_name,last_name,email,phone,city,country,signup_date,age
+C001,Alice,Johnson,alice.johnson@email.com,+1-555-0101,New York,USA,2022-01-15,28
+C002,Bob,Smith,bob.smith@email.com,+1-555-0102,Los Angeles,USA,2022-02-20,35
+C003,Carol,Williams,carol.w@email.com,+44-555-0103,London,UK,2022-03-10,42
+C004,David,Brown,david.brown@email.com,+1-555-0104,Chicago,USA,2022-04-05,29
+C005,Eva,Martinez,eva.m@email.com,+34-555-0105,Madrid,Spain,2022-05-18,31
+C006,Frank,Lee,frank.lee@email.com,+1-555-0106,San Francisco,USA,2022-06-22,45
+C007,Grace,Kim,grace.kim@email.com,+82-555-0107,Seoul,South Korea,2022-07-14,26
+C008,Henry,Wilson,henry.w@email.com,+1-555-0108,Houston,USA,2022-08-09,38
+C009,Iris,Chen,iris.chen@email.com,+86-555-0109,Shanghai,China,2022-09-30,33
+C010,Jack,Davis,jack.davis@email.com,+1-555-0110,Phoenix,USA,2022-10-11,40
+C011,Kara,Lopez,kara.l@email.com,,Miami,USA,2022-11-05,27
+C012,Liam,Taylor,liam.t@email.com,+1-555-0112,Boston,USA,2022-12-20,NULL
+C013,Mia,Anderson,mia.a@email.com,+49-555-0113,Berlin,Germany,2023-01-08,36
+C014,Noah,Thomas,noah.t@email.com,+1-555-0114,Seattle,USA,2023-02-14,NULL
+C015,Olivia,Harris,olivia.h@email.com,+33-555-0115,Paris,France,2023-03-25,30
