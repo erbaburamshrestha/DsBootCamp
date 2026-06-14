@@ -12,7 +12,7 @@
 
 CREATE TABLE IF NOT EXISTS bronze_customers (
     customer_id    TEXT,
-    first_name     TEXT,
+    firstname     TEXT,
     last_name      TEXT,
     email          TEXT,
     phone          TEXT,
